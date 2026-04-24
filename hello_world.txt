@@ -1,2 +1,3 @@
 HELLO WORLD!
 This me having my first tests of git and github!
+Trying to see if my commit messages would be editable on VS code.
